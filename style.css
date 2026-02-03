@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+/* font-family: "Open Sans", sans-serif; */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Hero Section Css  Start*/
+#hero{
+    background-image: url("assets/hero-bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 910px;
+    width: 1905px;
+    background-position: center;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 30px;
+
+}
+
+.hero-content{
+    width: 1000px;
+    text-align: center;
+}
+
+.hero-caption{
+color: rgba(255, 255, 255, 1);
+font-family: Work Sans;
+font-style: SemiBold;
+font-size: 32px;
+font-weight: 600;
+letter-spacing: 0%;
+text-align: center;
+}
+.hero-title{
+    color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-style: Bold;
+font-size: 64px;
+font-weight: 700;
+line-height: 80px;
+letter-spacing: 0%;
+text-align: center;
+align-items: center;
+
+}
+.hero-para{
+    color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-style: Medium;
+font-size: 18px;
+font-weight: 500;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+opacity: 0.7;
+}
+.hero-btn{
+    border-radius: 8px;
+background: rgba(82, 195, 3, 1);
+width: 282px;
+height: 65px;
+margin-top: 20px;
+
+
+}
+.hero-btn >a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 1);
+    
+font-family: Work Sans;
+
+font-size: 20px;
+font-weight: 800;
+line-height: 23px;
+text-align: center;
+}
+/* Hero Section Css  End*/
+
+
+
+
+/* Card Section Start */
+#card-box{
+height: 910px;
+width: 1905px;  
+}
+
+.para-container{
+    width: 691px;
+    height: 172px;
+    margin-bottom: 50px;
+}
+.subtitle{
+color: rgba(16, 16, 16, 1);
+opacity: 0.6;
+
+font-family: Work Sans;
+font-style: Medium;
+font-size: 24px;
+font-weight: 500;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+}
+.title{
+    color: rgba(16, 16, 16, 1);
+
+font-family: Work Sans;
+font-style: Bold;
+font-size: 48px;
+font-weight: 700;
+line-height: 64px;
+letter-spacing: 0%;
+text-align: center;
+}
+.container{
+/* width: 1320px; */
+display: flex;
+height: 1100px;
+text-align: center;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+
+}
+.card-container{
+    display: flex;
+    width: 1320px;  
+    justify-content:space-around;
+}
+.card{
+width: 424px;
+}
+.card-img{
+    width: 424px;
+height: 283px;
+}
+
+.card-subtitle{
+    margin: 15px 100px;
+    padding:14px 32px 14px 32px ;
+    border-radius: 5px;
+background-color:rgba(82, 195, 3, 0.15);
+color: rgba(16, 16, 16, 1);
+font-family: Work Sans;
+font-style: SemiBold;
+font-size: 24px;
+font-weight: 600;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+margin-top:20px;
+
+}
+.card-title{
+color: rgba(16, 16, 16, 1);
+
+font-family: Work Sans;
+font-style: SemiBold;
+font-size: 40px;
+font-weight: 600;
+line-height: 47px;
+letter-spacing: 0%;
+text-align: center;
+margin-top:20px;
+}
+.card-paragraph{
+color: rgba(16, 16, 16, 1);
+
+font-family: Work Sans;
+font-style: Medium;
+font-size: 18px;
+font-weight: 500;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+margin-top:20px;
+}
+.card-btn{
+    width: 212px;
+height: 65px;
+color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-style: SemiBold;
+font-size: 20px;
+font-weight: 600;
+line-height: 23px;
+letter-spacing: 0%;
+text-align: center;
+border-radius: 8px;
+background: rgba(82, 195, 3, 1);
+margin-top: 64px;
+}
+/* Card Section End */
+
+/* About us section start */
+#about-us{
+width: 1905px;
+height: 671px;
+display: flex;
+margin-top: 200px;
+
+align-items: center;
+justify-content:space-between;
+}
+.about-banner > img{
+   width: 952.5px;
+height: 671px; 
+}
+.about-caption{
+    width: 952.5px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+
+}
+.about-title{
+    color: rgba(16, 16, 16, 1);
+
+font-family: Work Sans;
+font-style: Bold;
+font-size: 48px;
+font-weight: 700;
+line-height: 64px;
+letter-spacing: 0%;
+text-align: center;
+margin-bottom: 30px;
+}
+.about-paragraph{
+    color: rgba(16, 16, 16, 1);
+
+font-family: Work Sans;
+font-style: Medium;
+font-size: 24px;
+font-weight: 500;
+line-height: 28px;
+letter-spacing: 0%;
+opacity: 0.6;
+
+}
+.follow{
+   color: rgba(16, 16, 16, 1);
+
+font-family: Work Sans;
+font-style: SemiBold;
+font-size: 32px;
+font-weight: 600;
+line-height: 38px;
+letter-spacing: 0%;
+text-align: center; 
+}
+.follow-icon{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* About us section end */
+
+/* Card Section Start */
+#card{
+       height: 910px;
+    width: 1905px; 
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.card-button{
+
+
+text-align: center
+
+}
+.card-button > button{
+    margin-top: 30px;
+    padding: 20px 20px;
+    color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-style: SemiBold;
+font-size: 20px;
+font-weight: 600;
+line-height: 23px;
+letter-spacing: 0%;
+border-radius: 8px;
+background: rgba(82, 195, 3, 1);
+}
+/* Card Section Start */
+
+#social{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 1905px;
+    height: 471px;
+    gap: 50px;
+    flex-direction: column;
+}
+.social-edit{
+    width: 1293px;
+    height: 526px;
+    align-items: center;
+}
